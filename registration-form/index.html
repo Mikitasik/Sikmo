@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Форма реєстрації</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">Лабораторна робота · JavaScript</p>
+    <h1>Реєстрація</h1>
+    <p class="intro">Заповніть усі поля форми. Дані не надсилаються на сервер.</p>
+    <form id="registration" novalidate>
+      <div class="field">
+        <label for="name">Ім'я</label>
+        <input id="name" type="text" required minlength="2" autocomplete="off" placeholder="Введіть ім'я" aria-describedby="name-error">
+        <small id="name-error" class="error"></small>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" type="email" required autocomplete="off" placeholder="name@example.com" aria-describedby="email-error">
+        <small id="email-error" class="error"></small>
+      </div>
+      <div class="field">
+        <label for="password">Пароль</label>
+        <input id="password" type="password" required minlength="6" autocomplete="new-password" placeholder="Мінімум 6 символів" aria-describedby="password-error">
+        <small id="password-error" class="error"></small>
+      </div>
+      <div class="field">
+        <label for="confirm">Підтвердження пароля</label>
+        <input id="confirm" type="password" required autocomplete="new-password" placeholder="Повторіть пароль" aria-describedby="confirm-error">
+        <small id="confirm-error" class="error"></small>
+      </div>
+      <div class="field terms">
+        <label for="terms"><input id="terms" type="checkbox" required aria-describedby="terms-error"> Погоджуюся з умовами</label>
+        <small id="terms-error" class="error"></small>
+      </div>
+      <div class="buttons">
+        <button type="submit">Надіслати</button>
+        <button type="button" id="clear">Очистити</button>
+      </div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+</body>
+</html>

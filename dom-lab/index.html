@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Робота з DOM</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <header><h1>Інтерактивна вебсторінка</h1><p>Лабораторна робота з JavaScript · Микита</p></header>
+        <section>
+            <span class="label">Завдання 2</span>
+            <h2 id="heading">Початковий текст</h2>
+            <button id="changeText" type="button">Змінити текст</button>
+        </section>
+        <section>
+            <span class="label">Завдання 3</span>
+            <h2>Привітання користувача</h2>
+            <label for="name">Ваше ім'я</label>
+            <input id="name" type="text" placeholder="Введіть ім'я">
+            <div class="buttons">
+                <button id="greet" type="button">Привітатися</button>
+                <button id="clear" type="button" class="secondary">Очистити</button>
+            </div>
+            <p id="result" aria-live="polite"></p>
+        </section>
+    </main>
+</body>
+</html>
